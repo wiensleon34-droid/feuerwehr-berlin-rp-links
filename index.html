@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feuerwehr Berlin RP | Offizielle Plattformen</title>
+
+<meta name="description" content="Alle offiziellen Plattformen der Feuerwehr Berlin RP. Folge uns auf Instagram, TikTok und YouTube oder tritt unserem Discord bei.">
+
+<meta name="theme-color" content="#080c13">
+
+<link rel="canonical" href="https://www.feuerwehr-berlin-rp.de/links">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080c13;
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    isolation: isolate;
+}
+
+.ambient-background {
+    position: fixed;
+    inset: -35%;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 20% 35%, #e0003055, transparent 35%),
+        radial-gradient(ellipse at 80% 60%, #0077ff55, transparent 35%),
+        radial-gradient(ellipse at 50% 50%, #182b4940, transparent 45%);
+    animation: backgroundMove 12s ease-in-out infinite alternate;
+}
+
+.ambient-background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        115deg,
+        transparent 35%,
+        #ffffff0c 50%,
+        transparent 65%
+    );
+    animation: lightSweep 9s linear infinite;
+}
+
+header {
+    position: relative;
+    text-align: center;
+    padding: 80px 20px 60px;
+    background: linear-gradient(
+        135deg,
+        #151b26ed,
+        #260b13e8,
+        #07182ae8
+    );
+    border-bottom: 2px solid #e02030;
+    box-shadow: 0 0 30px #e0203070;
+}
+
+.welcome {
+    color: #dddddd;
+    font-size: 17px;
+    margin-bottom: 22px;
+    animation: appear 1.5s ease;
+}
+
+header h1 {
+    font-size: clamp(30px, 6vw, 52px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    animation: led 3s infinite alternate;
+}
+
+header p {
+    margin-top: 20px;
+    color: #cccccc;
+    letter-spacing: 2px;
+}
+
+.container {
+    position: relative;
+    max-width: 760px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #aaaaaa;
+    line-height: 1.6;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px 22px;
+    margin: 18px 0;
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    background: #151d29e8;
+    border: 1px solid #39485d;
+    border-radius: 14px;
+    box-shadow: 0 0 12px #0879ff30;
+    transition: 0.3s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-5px);
+    border-color: #ff263b;
+    box-shadow:
+        0 0 12px #ff263b,
+        0 0 28px #0879ff;
+    background: #202b3b;
+}
+
+.social-link img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.social-link span {
+    flex: 1;
+    text-align: center;
+}
+
+.website-link {
+    border-color: #e02030;
+}
+
+.partner {
+    margin-top: 50px;
+    padding: 25px;
+    text-align: center;
+    background: #111a27e8;
+    border: 1px solid #0879ff;
+    border-radius: 14px;
+    box-shadow: 0 0 20px #0879ff40;
+}
+
+.partner h2 {
+    margin-bottom: 15px;
+}
+
+.partner summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 16px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #a51025, #0755b8);
+    box-shadow: 0 0 15px #0879ff60;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.partner summary::-webkit-details-marker {
+    display: none;
+}
+
+.partner summary:hover {
+    box-shadow: 0 0 25px #168aff;
+    transform: scale(1.02);
+}
+
+.partner-content {
+    padding: 22px 10px 5px;
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+.partner-content a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #65adff;
+    text-decoration: none;
+}
+
+.partner-content a:hover {
+    color: #ff5365;
+}
+
+footer {
+    position: relative;
+    text-align: center;
+    padding: 30px 15px;
+    color: #888888;
+    font-size: 13px;
+    line-height: 1.8;
+    border-top: 1px solid #252d39;
+}
+
+footer a {
+    color: #65adff;
+    text-decoration: none;
+}
+
+@keyframes led {
+    0% {
+        color: #ff303f;
+        text-shadow: 0 0 10px #ff303f, 0 0 25px #ff303f;
+    }
+    100% {
+        color: #4aa3ff;
+        text-shadow: 0 0 10px #168aff, 0 0 30px #168aff;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes backgroundMove {
+    0% {
+        transform: translate(-4%, -2%) scale(1);
+    }
+    50% {
+        transform: translate(4%, 3%) scale(1.12);
+    }
+    100% {
+        transform: translate(-2%, 4%) scale(1.05);
+    }
+}
+
+@keyframes lightSweep {
+    0% {
+        transform: translateX(-35%);
+    }
+    100% {
+        transform: translateX(35%);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 55px 15px 40px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .social-link {
+        font-size: 17px;
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .social-link img {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="ambient-background"></div>
+
+<header>
+    <div class="welcome">
+        Willkommen auf unserer offiziellen Plattformübersicht
+    </div>
+
+    <h1>FEUERWEHR BERLIN RP</h1>
+
+    <p>GEMEINSAM. STARK. FÜR BERLIN.</p>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <h2>Unsere Plattformen</h2>
+        <p>
+            Folge uns auf unseren offiziellen Kanälen
+            und bleibe immer auf dem neuesten Stand.
+        </p>
+    </section>
+
+    <a class="social-link"
+       href="https://www.instagram.com/feuerwehr_berlin_rp/"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="../../05_Icons/Social-Media-Icons/instagram.png"
+             alt="Instagram Logo">
+        <span>Instagram</span>
+    </a>
+
+    <a class="social-link"
+       href="https://www.tiktok.com/@feuerwehrberlinrp"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="../../05_Icons/Social-Media-Icons/tiktok.png"
+             alt="TikTok Logo">
+        <span>TikTok</span>
+    </a>
+
+    <a class="social-link"
+       href="https://www.youtube.com/@FeuerwehrBerlinRP"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="../../05_Icons/Social-Media-Icons/youtube.png"
+             alt="YouTube Logo">
+        <span>YouTube</span>
+    </a>
+
+    <a class="social-link"
+       href="https://discord.gg/m9fwWeJSm"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="../../05_Icons/Social-Media-Icons/discord.png"
+             alt="Discord Logo">
+        <span>Discord – Unser Server</span>
+    </a>
+
+    <a class="social-link website-link"
+       href="https://feuerwehr-berlin-rp.base44.app"
+       target="_blank"
+       rel="noopener noreferrer">
+        <span>🌐 Unsere offizielle Webseite</span>
+    </a>
+
+    <details class="partner">
+        <summary>🤝 Unsere Partnerschaften entdecken</summary>
+
+        <div class="partner-content">
+            <h3>Gemeinsam stärker!</h3>
+
+            <p>
+                Hier präsentieren wir zukünftig unsere
+                offiziellen Partnerschaften und Kooperationspartner.
+            </p>
+
+            <p>
+                Neue Kooperationen werden hier bekannt gegeben.
+            </p>
+        </div>
+    </details>
+
+</main>
+
+<footer>
+    © 2026 Feuerwehr Berlin RP – Alle Rechte vorbehalten.<br>
+    <a href="https://feuerwehr-berlin-rp.base44.app"
+       target="_blank"
+       rel="noopener noreferrer">
+        Offizielle Webseite
+    </a>
+    <br>
+    Geplante Adresse: www.feuerwehr-berlin-rp.de/links
+</footer>
+
+</body>
+</html>
